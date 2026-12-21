@@ -4,6 +4,8 @@
 <dict>
 	<key>bundleid</key>
 	<string>com.epilande.browser-tabs</string>
+	<key>category</key>
+	<string>Internet | Browser/URL Utilities</string>
 	<key>connections</key>
 	<dict>
 		<key>05291F67-A2F4-49A2-A3AA-23923B919638</key>
@@ -22,7 +24,7 @@
 				<key>destinationuid</key>
 				<string>A78D61D6-FD39-40C8-9C2D-169AEBE0C096</string>
 				<key>modifiers</key>
-				<integer>262144</integer>
+				<integer>1048576</integer>
 				<key>modifiersubtext</key>
 				<string>Copy url</string>
 				<key>vitoclose</key>
@@ -84,7 +86,30 @@
 				<key>destinationuid</key>
 				<string>44CB4B42-4CD6-4B69-B6C1-22E513EA1258</string>
 				<key>modifiers</key>
-				<integer>262144</integer>
+				<integer>1048576</integer>
+				<key>modifiersubtext</key>
+				<string>Copy url</string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>2FC31BF3-165C-4C7B-8E5B-F126F08A7278</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>D5193D01-14D6-4F49-A531-E30DD4FAC26B</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>destinationuid</key>
+				<string>44CB4B42-4CD6-4B69-B6C1-22E513EA1258</string>
+				<key>modifiers</key>
+				<integer>1048576</integer>
 				<key>modifiersubtext</key>
 				<string>Copy url</string>
 				<key>vitoclose</key>
@@ -108,7 +133,7 @@
 		<array>
 			<dict>
 				<key>destinationuid</key>
-				<string>66D908A6-B70B-46C5-9BCF-7E46F79D9270</string>
+				<string>95C76172-5A31-4C73-804B-2AEC9D9DD781</string>
 				<key>modifiers</key>
 				<integer>0</integer>
 				<key>modifiersubtext</key>
@@ -123,7 +148,7 @@
 				<key>destinationuid</key>
 				<string>44CB4B42-4CD6-4B69-B6C1-22E513EA1258</string>
 				<key>modifiers</key>
-				<integer>262144</integer>
+				<integer>1048576</integer>
 				<key>modifiersubtext</key>
 				<string>Copy url</string>
 				<key>vitoclose</key>
@@ -154,23 +179,12 @@
 			</dict>
 		</array>
 		<key>66D908A6-B70B-46C5-9BCF-7E46F79D9270</key>
+		<array/>
+		<key>6C2AEBAD-1654-4E73-B191-0BA3A41FE17D</key>
 		<array>
 			<dict>
 				<key>destinationuid</key>
-				<string>CB5A1966-6112-4E46-8190-43421806180B</string>
-				<key>modifiers</key>
-				<integer>0</integer>
-				<key>modifiersubtext</key>
-				<string></string>
-				<key>vitoclose</key>
-				<false/>
-			</dict>
-		</array>
-		<key>68F2AB5E-F637-4E20-8B72-F5A9955521A3</key>
-		<array>
-			<dict>
-				<key>destinationuid</key>
-				<string>19D506AF-987F-4A62-A64F-34ACCF8501D0</string>
+				<string>2CC42B2E-18BD-4200-9AF2-7C9CF10F2CD8</string>
 				<key>modifiers</key>
 				<integer>0</integer>
 				<key>modifiersubtext</key>
@@ -185,9 +199,9 @@
 				<key>destinationuid</key>
 				<string>A78D61D6-FD39-40C8-9C2D-169AEBE0C096</string>
 				<key>modifiers</key>
-				<integer>262144</integer>
+				<integer>1048576</integer>
 				<key>modifiersubtext</key>
-				<string></string>
+				<string>Copy URL</string>
 				<key>vitoclose</key>
 				<false/>
 			</dict>
@@ -244,7 +258,7 @@
 				<key>destinationuid</key>
 				<string>44CB4B42-4CD6-4B69-B6C1-22E513EA1258</string>
 				<key>modifiers</key>
-				<integer>262144</integer>
+				<integer>1048576</integer>
 				<key>modifiersubtext</key>
 				<string>Copy url</string>
 				<key>vitoclose</key>
@@ -264,11 +278,37 @@
 				<false/>
 			</dict>
 		</array>
+		<key>95C76172-5A31-4C73-804B-2AEC9D9DD781</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>66D908A6-B70B-46C5-9BCF-7E46F79D9270</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>A634772E-547E-4ACC-A9DE-C15141706C63</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>95C76172-5A31-4C73-804B-2AEC9D9DD781</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
 		<key>A78D61D6-FD39-40C8-9C2D-169AEBE0C096</key>
 		<array>
 			<dict>
 				<key>destinationuid</key>
-				<string>B4244A14-9629-4620-BA03-C90CEADF68F7</string>
+				<string>95C76172-5A31-4C73-804B-2AEC9D9DD781</string>
 				<key>modifiers</key>
 				<integer>0</integer>
 				<key>modifiersubtext</key>
@@ -281,20 +321,7 @@
 		<array>
 			<dict>
 				<key>destinationuid</key>
-				<string>68F2AB5E-F637-4E20-8B72-F5A9955521A3</string>
-				<key>modifiers</key>
-				<integer>0</integer>
-				<key>modifiersubtext</key>
-				<string></string>
-				<key>vitoclose</key>
-				<false/>
-			</dict>
-		</array>
-		<key>B4244A14-9629-4620-BA03-C90CEADF68F7</key>
-		<array>
-			<dict>
-				<key>destinationuid</key>
-				<string>970145EF-4ABC-4829-AA79-F48C6B355296</string>
+				<string>95C76172-5A31-4C73-804B-2AEC9D9DD781</string>
 				<key>modifiers</key>
 				<integer>0</integer>
 				<key>modifiersubtext</key>
@@ -309,7 +336,7 @@
 				<key>destinationuid</key>
 				<string>44CB4B42-4CD6-4B69-B6C1-22E513EA1258</string>
 				<key>modifiers</key>
-				<integer>262144</integer>
+				<integer>1048576</integer>
 				<key>modifiersubtext</key>
 				<string>Copy url</string>
 				<key>vitoclose</key>
@@ -352,6 +379,19 @@
 				<false/>
 			</dict>
 		</array>
+		<key>D5193D01-14D6-4F49-A531-E30DD4FAC26B</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>F45500ED-412B-4C62-A7AC-4A29E3F6647F</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
 		<key>DEE15E7C-F267-429B-ADCF-488D7976E7F7</key>
 		<array>
 			<dict>
@@ -368,7 +408,7 @@
 				<key>destinationuid</key>
 				<string>AC2709D8-3DEF-4B31-91F9-2D152F2D8949</string>
 				<key>modifiers</key>
-				<integer>262144</integer>
+				<integer>1048576</integer>
 				<key>modifiersubtext</key>
 				<string>Copy url</string>
 				<key>vitoclose</key>
@@ -414,6 +454,19 @@
 				<false/>
 			</dict>
 		</array>
+		<key>EC224D7F-F3CC-4D98-883D-23B4A36AC2C9</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>2CC42B2E-18BD-4200-9AF2-7C9CF10F2CD8</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
 		<key>ED9A84AE-70AB-49EC-81C6-DC9B9481B8A8</key>
 		<array>
 			<dict>
@@ -427,17 +480,30 @@
 				<false/>
 			</dict>
 		</array>
+		<key>EE78F56A-23B6-4D5F-999A-D637031096B9</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>2FC31BF3-165C-4C7B-8E5B-F126F08A7278</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
 		<key>F21C0900-31CD-4A06-86DE-0CDECA1E0062</key>
 		<array/>
 	</dict>
 	<key>createdby</key>
-	<string>Emmanuel Pilande</string>
+	<string>Emmanuel Pilande + LR</string>
 	<key>description</key>
-	<string>Search browser tabs from Chrome, Arc, Brave, Safari, etc..</string>
+	<string>Search browser tabs from Chrome, Arc, Brave, Safari, etc.. + Go back to last tab</string>
 	<key>disabled</key>
 	<false/>
 	<key>name</key>
-	<string>Browser Tabs</string>
+	<string>Browser Tabs + Copy URL ⭐️</string>
 	<key>objects</key>
 	<array>
 		<dict>
@@ -452,9 +518,11 @@
 				<key>focusedappvariablename</key>
 				<string></string>
 				<key>hotkey</key>
-				<integer>0</integer>
+				<integer>8</integer>
 				<key>hotmod</key>
-				<integer>0</integer>
+				<integer>655360</integer>
+				<key>hotstring</key>
+				<string>C</string>
 				<key>leftcursor</key>
 				<false/>
 				<key>modsmode</key>
@@ -485,7 +553,7 @@
 				<key>escaping</key>
 				<integer>68</integer>
 				<key>keyword</key>
-				<string>chrome tabs</string>
+				<string>ct</string>
 				<key>queuedelaycustom</key>
 				<integer>3</integer>
 				<key>queuedelayimmediatelyinitially</key>
@@ -501,7 +569,7 @@
 				<key>scriptargtype</key>
 				<integer>1</integer>
 				<key>scriptfile</key>
-				<string>list-tabs</string>
+				<string></string>
 				<key>subtext</key>
 				<string></string>
 				<key>title</key>
@@ -560,6 +628,243 @@
 			<string>0FBBBF7A-CB7C-4719-9199-A7AD390B6198</string>
 			<key>version</key>
 			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>action</key>
+				<integer>0</integer>
+				<key>argument</key>
+				<integer>0</integer>
+				<key>focusedappvariable</key>
+				<false/>
+				<key>focusedappvariablename</key>
+				<string></string>
+				<key>hotkey</key>
+				<integer>80</integer>
+				<key>hotmod</key>
+				<integer>8650752</integer>
+				<key>hotstring</key>
+				<string>F19</string>
+				<key>leftcursor</key>
+				<false/>
+				<key>modsmode</key>
+				<integer>0</integer>
+				<key>relatedAppsMode</key>
+				<integer>0</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.trigger.hotkey</string>
+			<key>uid</key>
+			<string>EC224D7F-F3CC-4D98-883D-23B4A36AC2C9</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>applescript</key>
+				<string>property lastTabFile : "/tmp/chrome_last_tab.txt"
+
+on alfred_script(q)
+    try
+        tell application "Google Chrome"
+            if not (exists front window) then
+                return "No Chrome windows found"
+            end if
+            
+            set tabCount to count tabs of front window
+            if tabCount &lt; 2 then
+                return "Only one tab in the current window"
+            end if
+            
+            set currentIndex to active tab index of front window
+            
+            -- Read the last tab index from file
+            try
+                set lastTabIndex to (do shell script "cat " &amp; quoted form of lastTabFile) as number
+            on error
+                set lastTabIndex to 0
+            end try
+            
+            -- If lastTabIndex is 0 or same as current, default to previous tab
+            if lastTabIndex = 0 or lastTabIndex = currentIndex then
+                set newIndex to currentIndex - 1
+                if newIndex = 0 then set newIndex to tabCount
+            else
+                set newIndex to lastTabIndex
+            end if
+            
+            -- Switch to the new tab
+            set active tab index of front window to newIndex
+            
+            -- Save current tab index for next time
+            do shell script "echo " &amp; currentIndex &amp; " &gt; " &amp; quoted form of lastTabFile
+            
+            set activeTabTitle to title of active tab of front window
+            return "Switched to tab " &amp; newIndex &amp; ": " &amp; activeTabTitle
+        end tell
+    on error errMsg
+        return "Error: " &amp; errMsg
+    end try
+end alfred_script
+
+on run
+    return alfred_script("")
+end run</string>
+				<key>cachescript</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.applescript</string>
+			<key>uid</key>
+			<string>2CC42B2E-18BD-4200-9AF2-7C9CF10F2CD8</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<true/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>2</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<false/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>escaping</key>
+				<integer>68</integer>
+				<key>keyword</key>
+				<string>gt</string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<false/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>1</integer>
+				<key>runningsubtext</key>
+				<string>Loading tabs...</string>
+				<key>script</key>
+				<string>./list-tabs.js "Google Chrome Canary"</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>subtext</key>
+				<string></string>
+				<key>title</key>
+				<string>Canary - Tabs</string>
+				<key>type</key>
+				<integer>0</integer>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>2FC31BF3-165C-4C7B-8E5B-F126F08A7278</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>action</key>
+				<integer>0</integer>
+				<key>argument</key>
+				<integer>0</integer>
+				<key>focusedappvariable</key>
+				<false/>
+				<key>focusedappvariablename</key>
+				<string></string>
+				<key>hotkey</key>
+				<integer>5</integer>
+				<key>hotmod</key>
+				<integer>655360</integer>
+				<key>hotstring</key>
+				<string>G</string>
+				<key>leftcursor</key>
+				<false/>
+				<key>modsmode</key>
+				<integer>0</integer>
+				<key>relatedAppsMode</key>
+				<integer>0</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.trigger.hotkey</string>
+			<key>uid</key>
+			<string>EE78F56A-23B6-4D5F-999A-D637031096B9</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>argument</key>
+				<string>{query}</string>
+				<key>passthroughargument</key>
+				<false/>
+				<key>variables</key>
+				<dict>
+					<key>browser</key>
+					<string>Google Chrome Canary</string>
+				</dict>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.utility.argument</string>
+			<key>uid</key>
+			<string>D5193D01-14D6-4F49-A531-E30DD4FAC26B</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>action</key>
+				<integer>0</integer>
+				<key>argument</key>
+				<integer>0</integer>
+				<key>focusedappvariable</key>
+				<false/>
+				<key>focusedappvariablename</key>
+				<string></string>
+				<key>hotkey</key>
+				<integer>-1</integer>
+				<key>hotmod</key>
+				<integer>1048576</integer>
+				<key>hotstring</key>
+				<string>double tap</string>
+				<key>leftcursor</key>
+				<false/>
+				<key>modsmode</key>
+				<integer>1</integer>
+				<key>relatedApps</key>
+				<array>
+					<string>com.apple.SafariTechnologyPreview</string>
+					<string>org.mozilla.firefox</string>
+					<string>com.google.Chrome</string>
+					<string>org.mozilla.firefoxdeveloperedition</string>
+					<string>com.apple.Safari</string>
+					<string>com.google.Chrome.beta</string>
+					<string>com.google.Chrome.canary</string>
+					<string>org.chromium.Chromium</string>
+					<string>com.vivaldi.Vivaldi</string>
+					<string>company.thebrowser.Browser</string>
+				</array>
+				<key>relatedAppsMode</key>
+				<integer>1</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.trigger.hotkey</string>
+			<key>uid</key>
+			<string>6C2AEBAD-1654-4E73-B191-0BA3A41FE17D</string>
+			<key>version</key>
+			<integer>2</integer>
 		</dict>
 		<dict>
 			<key>config</key>
@@ -690,46 +995,6 @@
 		<dict>
 			<key>config</key>
 			<dict>
-				<key>lastpathcomponent</key>
-				<false/>
-				<key>onlyshowifquerypopulated</key>
-				<true/>
-				<key>removeextension</key>
-				<false/>
-				<key>text</key>
-				<string>{query}</string>
-				<key>title</key>
-				<string>Copied to clipboard</string>
-			</dict>
-			<key>type</key>
-			<string>alfred.workflow.output.notification</string>
-			<key>uid</key>
-			<string>CB5A1966-6112-4E46-8190-43421806180B</string>
-			<key>version</key>
-			<integer>1</integer>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
-				<key>autopaste</key>
-				<false/>
-				<key>clipboardtext</key>
-				<string>{query}</string>
-				<key>ignoredynamicplaceholders</key>
-				<false/>
-				<key>transient</key>
-				<false/>
-			</dict>
-			<key>type</key>
-			<string>alfred.workflow.output.clipboard</string>
-			<key>uid</key>
-			<string>66D908A6-B70B-46C5-9BCF-7E46F79D9270</string>
-			<key>version</key>
-			<integer>3</integer>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
 				<key>alfredfiltersresults</key>
 				<true/>
 				<key>alfredfiltersresultsmatchmode</key>
@@ -743,7 +1008,7 @@
 				<key>escaping</key>
 				<integer>68</integer>
 				<key>keyword</key>
-				<string>vivaldi tabs</string>
+				<string>vivaldi tabs||vt</string>
 				<key>queuedelaycustom</key>
 				<integer>3</integer>
 				<key>queuedelayimmediatelyinitially</key>
@@ -759,7 +1024,7 @@
 				<key>scriptargtype</key>
 				<integer>1</integer>
 				<key>scriptfile</key>
-				<string>list-tabs</string>
+				<string></string>
 				<key>subtext</key>
 				<string></string>
 				<key>title</key>
@@ -767,7 +1032,7 @@
 				<key>type</key>
 				<integer>0</integer>
 				<key>withspace</key>
-				<true/>
+				<false/>
 			</dict>
 			<key>type</key>
 			<string>alfred.workflow.input.scriptfilter</string>
@@ -822,6 +1087,38 @@
 			<string>alfred.workflow.utility.argument</string>
 			<key>uid</key>
 			<string>0C66AA56-A328-4470-B5C2-7A812B8F96C7</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>autopaste</key>
+				<true/>
+				<key>clipboardtext</key>
+				<string>{query}</string>
+				<key>ignoredynamicplaceholders</key>
+				<false/>
+				<key>transient</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.output.clipboard</string>
+			<key>uid</key>
+			<string>66D908A6-B70B-46C5-9BCF-7E46F79D9270</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>type</key>
+				<integer>0</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.utility.transform</string>
+			<key>uid</key>
+			<string>95C76172-5A31-4C73-804B-2AEC9D9DD781</string>
 			<key>version</key>
 			<integer>1</integer>
 		</dict>
@@ -991,7 +1288,7 @@
 				<key>escaping</key>
 				<integer>68</integer>
 				<key>keyword</key>
-				<string>safari tabs</string>
+				<string>st</string>
 				<key>queuedelaycustom</key>
 				<integer>3</integer>
 				<key>queuedelayimmediatelyinitially</key>
@@ -1124,46 +1421,6 @@
 		<dict>
 			<key>config</key>
 			<dict>
-				<key>autopaste</key>
-				<false/>
-				<key>clipboardtext</key>
-				<string>{query}</string>
-				<key>ignoredynamicplaceholders</key>
-				<false/>
-				<key>transient</key>
-				<false/>
-			</dict>
-			<key>type</key>
-			<string>alfred.workflow.output.clipboard</string>
-			<key>uid</key>
-			<string>B4244A14-9629-4620-BA03-C90CEADF68F7</string>
-			<key>version</key>
-			<integer>3</integer>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
-				<key>lastpathcomponent</key>
-				<false/>
-				<key>onlyshowifquerypopulated</key>
-				<true/>
-				<key>removeextension</key>
-				<false/>
-				<key>text</key>
-				<string>{query}</string>
-				<key>title</key>
-				<string>Copied to clipboard</string>
-			</dict>
-			<key>type</key>
-			<string>alfred.workflow.output.notification</string>
-			<key>uid</key>
-			<string>970145EF-4ABC-4829-AA79-F48C6B355296</string>
-			<key>version</key>
-			<integer>1</integer>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
 				<key>action</key>
 				<integer>0</integer>
 				<key>argument</key>
@@ -1280,8 +1537,12 @@
 				<false/>
 				<key>modsmode</key>
 				<integer>0</integer>
+				<key>relatedApps</key>
+				<array>
+					<string>com.apple.finder</string>
+				</array>
 				<key>relatedAppsMode</key>
-				<integer>0</integer>
+				<integer>2</integer>
 			</dict>
 			<key>type</key>
 			<string>alfred.workflow.trigger.hotkey</string>
@@ -1336,27 +1597,6 @@
 		<dict>
 			<key>config</key>
 			<dict>
-				<key>lastpathcomponent</key>
-				<false/>
-				<key>onlyshowifquerypopulated</key>
-				<true/>
-				<key>removeextension</key>
-				<false/>
-				<key>text</key>
-				<string>{query}</string>
-				<key>title</key>
-				<string>Copied to clipboard</string>
-			</dict>
-			<key>type</key>
-			<string>alfred.workflow.output.notification</string>
-			<key>uid</key>
-			<string>19D506AF-987F-4A62-A64F-34ACCF8501D0</string>
-			<key>version</key>
-			<integer>1</integer>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
 				<key>concurrently</key>
 				<false/>
 				<key>escaping</key>
@@ -1382,25 +1622,6 @@
 			<key>version</key>
 			<integer>2</integer>
 		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
-				<key>autopaste</key>
-				<false/>
-				<key>clipboardtext</key>
-				<string>{query}</string>
-				<key>ignoredynamicplaceholders</key>
-				<false/>
-				<key>transient</key>
-				<false/>
-			</dict>
-			<key>type</key>
-			<string>alfred.workflow.output.clipboard</string>
-			<key>uid</key>
-			<string>68F2AB5E-F637-4E20-8B72-F5A9955521A3</string>
-			<key>version</key>
-			<integer>3</integer>
-		</dict>
 	</array>
 	<key>readme</key>
 	<string>Github Repo: https://github.com/epilande/alfred-browser-tabs
@@ -1420,35 +1641,28 @@ Commands:
 			<key>xpos</key>
 			<real>325</real>
 			<key>ypos</key>
-			<real>840</real>
+			<real>790</real>
 		</dict>
 		<key>09BC1A83-0DA0-4A1E-9CBA-C386596E997A</key>
 		<dict>
 			<key>xpos</key>
-			<real>600</real>
+			<real>605</real>
 			<key>ypos</key>
-			<real>1270</real>
+			<real>1150</real>
 		</dict>
 		<key>0C66AA56-A328-4470-B5C2-7A812B8F96C7</key>
 		<dict>
 			<key>xpos</key>
-			<real>600</real>
+			<real>605</real>
 			<key>ypos</key>
-			<real>460</real>
+			<real>525</real>
 		</dict>
 		<key>0FBBBF7A-CB7C-4719-9199-A7AD390B6198</key>
 		<dict>
 			<key>xpos</key>
-			<real>600</real>
+			<real>605</real>
 			<key>ypos</key>
 			<real>100</real>
-		</dict>
-		<key>19D506AF-987F-4A62-A64F-34ACCF8501D0</key>
-		<dict>
-			<key>xpos</key>
-			<real>1260</real>
-			<key>ypos</key>
-			<real>1405</real>
 		</dict>
 		<key>1EF5C902-0F47-47F1-BCBB-5BA273DE5101</key>
 		<dict>
@@ -1457,54 +1671,74 @@ Commands:
 			<key>ypos</key>
 			<real>70</real>
 		</dict>
+		<key>2CC42B2E-18BD-4200-9AF2-7C9CF10F2CD8</key>
+		<dict>
+			<key>colorindex</key>
+			<integer>8</integer>
+			<key>xpos</key>
+			<real>1255</real>
+			<key>ypos</key>
+			<real>200</real>
+		</dict>
+		<key>2FC31BF3-165C-4C7B-8E5B-F126F08A7278</key>
+		<dict>
+			<key>xpos</key>
+			<real>325</real>
+			<key>ypos</key>
+			<real>205</real>
+		</dict>
 		<key>2FCC8294-6DBE-4C23-A1F4-4F269DD785A8</key>
 		<dict>
 			<key>xpos</key>
 			<real>80</real>
 			<key>ypos</key>
-			<real>840</real>
+			<real>790</real>
 		</dict>
 		<key>44CB4B42-4CD6-4B69-B6C1-22E513EA1258</key>
 		<dict>
 			<key>xpos</key>
 			<real>890</real>
 			<key>ypos</key>
-			<real>255</real>
+			<real>355</real>
 		</dict>
 		<key>45BA3C52-3F5F-462D-8F18-DE516A900E69</key>
 		<dict>
 			<key>xpos</key>
 			<real>325</real>
 			<key>ypos</key>
-			<real>615</real>
+			<real>650</real>
 		</dict>
 		<key>65431590-9278-40EF-9297-D4B1DED4AB97</key>
 		<dict>
 			<key>xpos</key>
 			<real>80</real>
 			<key>ypos</key>
-			<real>1240</real>
+			<real>1120</real>
 		</dict>
 		<key>66D908A6-B70B-46C5-9BCF-7E46F79D9270</key>
 		<dict>
 			<key>xpos</key>
-			<real>1075</real>
+			<real>1395</real>
 			<key>ypos</key>
-			<real>255</real>
+			<real>590</real>
 		</dict>
-		<key>68F2AB5E-F637-4E20-8B72-F5A9955521A3</key>
+		<key>6C2AEBAD-1654-4E73-B191-0BA3A41FE17D</key>
 		<dict>
+			<key>colorindex</key>
+			<integer>8</integer>
+			<key>note</key>
+			<string>Go back to last tab</string>
 			<key>xpos</key>
-			<real>1075</real>
+			<real>1080</real>
 			<key>ypos</key>
-			<real>1405</real>
+			<real>265</real>
 		</dict>
 		<key>7ABACCB4-CB3E-4944-ACF4-5A13D66C5688</key>
 		<dict>
 			<key>xpos</key>
 			<real>325</real>
 			<key>ypos</key>
-			<real>1015</real>
+			<real>965</real>
 		</dict>
 		<key>7AC39D00-6734-413D-A922-8B018F1D755C</key>
 		<dict>
@@ -1518,126 +1752,137 @@ Commands:
 			<key>xpos</key>
 			<real>80</real>
 			<key>ypos</key>
-			<real>435</real>
+			<real>500</real>
 		</dict>
 		<key>7E9CA23F-2FF6-47EF-993D-6157788B9FD4</key>
 		<dict>
 			<key>xpos</key>
 			<real>325</real>
 			<key>ypos</key>
-			<real>255</real>
+			<real>355</real>
 		</dict>
 		<key>7FE334B2-8D0A-40CF-96C0-334C39924EFC</key>
 		<dict>
 			<key>xpos</key>
-			<real>600</real>
+			<real>605</real>
 			<key>ypos</key>
-			<real>870</real>
+			<real>820</real>
 		</dict>
-		<key>970145EF-4ABC-4829-AA79-F48C6B355296</key>
+		<key>95C76172-5A31-4C73-804B-2AEC9D9DD781</key>
 		<dict>
 			<key>xpos</key>
-			<real>1260</real>
+			<real>1215</real>
 			<key>ypos</key>
-			<real>1015</real>
+			<real>625</real>
 		</dict>
 		<key>A634772E-547E-4ACC-A9DE-C15141706C63</key>
 		<dict>
 			<key>xpos</key>
 			<real>890</real>
 			<key>ypos</key>
-			<real>1240</real>
+			<real>1120</real>
 		</dict>
 		<key>A78D61D6-FD39-40C8-9C2D-169AEBE0C096</key>
 		<dict>
 			<key>xpos</key>
 			<real>890</real>
 			<key>ypos</key>
-			<real>1015</real>
+			<real>965</real>
 		</dict>
 		<key>AC2709D8-3DEF-4B31-91F9-2D152F2D8949</key>
 		<dict>
 			<key>xpos</key>
 			<real>890</real>
 			<key>ypos</key>
-			<real>1405</real>
-		</dict>
-		<key>B4244A14-9629-4620-BA03-C90CEADF68F7</key>
-		<dict>
-			<key>xpos</key>
-			<real>1075</real>
-			<key>ypos</key>
-			<real>1015</real>
+			<real>1285</real>
 		</dict>
 		<key>C670C61E-A7A8-4A02-9A61-453AAD409775</key>
 		<dict>
 			<key>xpos</key>
 			<real>325</real>
 			<key>ypos</key>
-			<real>435</real>
+			<real>500</real>
 		</dict>
 		<key>C8E50614-8F9B-49CF-8931-2A67367526F4</key>
 		<dict>
 			<key>xpos</key>
-			<real>600</real>
+			<real>605</real>
 			<key>ypos</key>
-			<real>250</real>
-		</dict>
-		<key>CB5A1966-6112-4E46-8190-43421806180B</key>
-		<dict>
-			<key>xpos</key>
-			<real>1260</real>
-			<key>ypos</key>
-			<real>255</real>
+			<real>310</real>
 		</dict>
 		<key>D323F518-CB9B-43B2-A0F2-DD3D3A7FFCDF</key>
 		<dict>
 			<key>xpos</key>
-			<real>600</real>
+			<real>605</real>
 			<key>ypos</key>
-			<real>1045</real>
+			<real>995</real>
+		</dict>
+		<key>D5193D01-14D6-4F49-A531-E30DD4FAC26B</key>
+		<dict>
+			<key>xpos</key>
+			<real>605</real>
+			<key>ypos</key>
+			<real>235</real>
 		</dict>
 		<key>DEE15E7C-F267-429B-ADCF-488D7976E7F7</key>
 		<dict>
 			<key>xpos</key>
 			<real>325</real>
 			<key>ypos</key>
-			<real>1240</real>
+			<real>1120</real>
 		</dict>
 		<key>E5B3D963-2A31-4859-AAA7-D8ED845B0B29</key>
 		<dict>
 			<key>xpos</key>
-			<real>600</real>
+			<real>605</real>
 			<key>ypos</key>
-			<real>645</real>
+			<real>680</real>
 		</dict>
 		<key>E94113C4-541E-4E5E-A595-C56E5141DCCF</key>
 		<dict>
 			<key>xpos</key>
 			<real>80</real>
 			<key>ypos</key>
-			<real>615</real>
+			<real>650</real>
 		</dict>
 		<key>EA96FB48-3A34-4C28-823C-07502A6DB319</key>
 		<dict>
 			<key>xpos</key>
 			<real>80</real>
 			<key>ypos</key>
-			<real>255</real>
+			<real>355</real>
+		</dict>
+		<key>EC224D7F-F3CC-4D98-883D-23B4A36AC2C9</key>
+		<dict>
+			<key>colorindex</key>
+			<integer>8</integer>
+			<key>note</key>
+			<string>Go back to last tab</string>
+			<key>xpos</key>
+			<real>1085</real>
+			<key>ypos</key>
+			<real>135</real>
 		</dict>
 		<key>ED9A84AE-70AB-49EC-81C6-DC9B9481B8A8</key>
 		<dict>
 			<key>xpos</key>
 			<real>80</real>
 			<key>ypos</key>
-			<real>1015</real>
+			<real>965</real>
+		</dict>
+		<key>EE78F56A-23B6-4D5F-999A-D637031096B9</key>
+		<dict>
+			<key>xpos</key>
+			<real>80</real>
+			<key>ypos</key>
+			<real>205</real>
 		</dict>
 		<key>F21C0900-31CD-4A06-86DE-0CDECA1E0062</key>
 		<dict>
 			<key>xpos</key>
 			<real>890</real>
 			<key>ypos</key>
-			<real>840</real>
+			<real>790</real>
 		</dict>
 		<key>F45500ED-412B-4C62-A7AC-4A29E3F6647F</key>
 		<dict>
@@ -1649,10 +1894,8 @@ Commands:
 	</dict>
 	<key>userconfigurationconfig</key>
 	<array/>
-	<key>variablesdontexport</key>
-	<array/>
 	<key>version</key>
-	<string>1.0.7</string>
+	<string>1.0.8</string>
 	<key>webaddress</key>
 	<string>https://github.com/epilande/alfred-browser-tabs</string>
 </dict>
